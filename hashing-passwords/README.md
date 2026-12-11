@@ -39,7 +39,7 @@ pip install bcrypt cryptography
 
 5. Password Verification: The user is prompted to enter a password, which is then checked against the stored hashed password.
 
-You can run the project in Jupyter Notebook by opening the Hashing Passwords.ipynb file.
+You can run the project in Jupyter Notebook by opening [hashing-passwords.ipynb](hashing-passwords.ipynb).
 
 ## License
 This project is open source, under the terms of the MIT License.
