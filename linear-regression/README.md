@@ -1,10 +1,13 @@
 # Linear Regression
 
-Simple linear regression from scratch in Python with NumPy, checked against SciPy's
-`stats.linregress`, and plotted with Matplotlib.
+Two takes on simple linear regression:
 
-- [linear-regression.ipynb](linear-regression.ipynb): the notebook walkthrough
-- [regression.py](regression.py): the same model as a plain script
+- [linear-regression.ipynb](linear-regression.ipynb) fits scikit-learn's
+  `LinearRegression` to a CSV dataset and plots the fitted line on the training
+  and test sets. It reads `train.csv` from this folder: every column except the
+  last is a feature, and the last column is the target. The dataset isn't included.
+- [regression.py](regression.py) does it by hand on a small built-in dataset. It
+  works out the slope from the correlation coefficient (using z-scores) and the
+  ratio of standard deviations, then prints the percentage error of each point.
 
-The notebook reads a `train.csv` file with `x` and `y` columns from this folder. The
-dataset isn't included. The Kaggle "Linear Regression" dataset (train.csv) works.
+Needs `numpy`, `pandas`, `matplotlib`, `scipy` and `scikit-learn`.

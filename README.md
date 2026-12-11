@@ -5,10 +5,10 @@ README that explains the goal, the method and the result.
 
 | Notebook | What it explores |
 |---|---|
-| [hashing-passwords](hashing-passwords/) | Password hashing with bcrypt, plus file encryption with Fernet and RSA |
+| [hashing-passwords](hashing-passwords/) | Password hashing with bcrypt, and encrypting a config file with Fernet (key derived with PBKDF2) |
 | [python-libraries-comparison](python-libraries-comparison/) | Pandas vs Vaex vs Polars on common data analysis tasks |
 | [file-system-comparison](file-system-comparison/) | CSV vs Pickle vs Parquet vs Feather: file size and read/write speed |
-| [linear-regression](linear-regression/) | Simple linear regression from scratch, checked against SciPy |
+| [linear-regression](linear-regression/) | Linear regression with scikit-learn, and by hand from the correlation coefficient |
 
 ## Run
 
@@ -18,5 +18,5 @@ pip install jupyter pandas numpy matplotlib scipy
 jupyter notebook
 ```
 
-Some notebooks need extra packages (bcrypt, cryptography, vaex, polars, pyarrow).
+Some notebooks need extra packages (bcrypt, cryptography, scikit-learn, vaex, polars, pyarrow).
 Each folder's README lists them.
